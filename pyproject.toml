@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fleet-aps-failure-conformal-ops-platform"
+version = "1.0.0"
+description = "Heavy-duty fleet Air Pressure System (APS) failure prediction, 170-sensor MNAR audit, IDA 2016 50:1 cost optimization, Mondrian conformal prediction, Q1-Q3 -> Q4 Extreme shift & ISO 55000 governance on UCI #421 (76,000 real truck cycles)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Alejandro Montejo de Luna" }]
+dependencies = [
+  "numpy>=1.26",
+  "pydantic>=2.6",
+  "fastapi>=0.110",
+  "uvicorn>=0.27",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "httpx>=0.27"]
+
+[project.scripts]
+fleet-ai = "fleet_aps_ai.cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

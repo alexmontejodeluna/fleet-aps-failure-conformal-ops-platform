@@ -1,0 +1,5 @@
+quartile,test_trucks,failure_pct,raw_fpr_pct,mit_fpr_pct,raw_tpr_pct,mit_tpr_pct,cost_per_truck_eur
+Q1_Light,3853,0.0,0.0,3.37,0.0,0.0,0.0
+Q2_Medium,4098,0.073,0.05,3.44,33.33,100.0,0.25
+Q3_Heavy,3996,0.075,0.08,3.43,33.33,66.67,0.26
+Q4_Extreme,4053,9.104,14.14,3.5,96.75,81.3,2.77

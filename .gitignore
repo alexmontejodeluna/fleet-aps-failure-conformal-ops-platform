@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.tmp_pytest/
+*.egg-info/
+dist/
+build/
+data/raw/*.zip
+results/fleet_aps_warehouse.sqlite
+.env
